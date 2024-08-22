@@ -1,3 +1,5 @@
+## Index
+
 # What is Kuriakuto?
 Kuriakuto is a Godot plugin that adds reactivity to the Godot game engine in a similar way to popular JavaScript frontend frameworks, in particular Vue.
 
